@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-moon.svg">
-  <img width="100%" src="./profile-sunset.svg" alt="gdtiti · 写了二十多年代码，还是喜欢造工具。山崖上的小猫正看着湖畔的灯火。">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile-moon.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile-sunset.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-moon.png">
+  <img width="100%" src="./profile-sunset.png" alt="gdtiti · 写了二十多年代码，还是喜欢造工具。山崖上的小猫正看着湖畔的灯火。">
 </picture>
 
 从 Flash 和 Unity 到今天的 AI 开发环境，我喜欢把工作里反复碰到的小麻烦，做成能直接用的工具。
